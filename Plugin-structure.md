@@ -1,0 +1,31 @@
+# Plugin structure
+The following list explains how the plugin code is structured and divided:
+## classes
+Contains class definitions, supports Moodle class auto-loading
+* event: contains classes that log events in the log
+* form: contains forming classes that use Moodle form API
+* local: contains classes that work in a local Moodle environment, including auto setup and forming of data
+* output: contains classes that output data with output API
+## db
+Defines parts of the plugin required by Moodle
+* access.php: contains plugin capabilities, uses access API
+* install.php: contains code run at plugin installation process
+* install.xml: contains the database schema of the plugin
+* uninstall.php: contains the code run at plugin uninstallation
+* upgrade.php: contains the code run when the plugin is upgraded, for example when changes are made to the plugin
+* upgradelib.php used to group and clear the upgrading code in the upgrade.php
+## lang
+Contains the strings used in the plugin, currently supports english
+## teachers
+Contains several php scripts for tasks used by teachers
+## templates
+Contains mustache-templates, that are a part of the Moodle output API
+## tests
+Contains PHPunit tests, that are using Moodle test API
+* calls.php: contains scripts for function to call API
+* courses.php: contains script to get and set the information of the courses using calls functions
+* index.php: script to show all the course information from the requested course in the Moodle page
+* lib.php: contains all the functions Moodle requires of all the Moodle plugins
+* local_settings.php: contains plugins local settings defined with constants
+* locallib.php: sets requirements for the moodle page, for example requirement for custom Javascript and CSS
+
