@@ -28,4 +28,6 @@ Contains PHPunit tests, that are using Moodle test API
 * lib.php: contains all the functions Moodle requires of all the Moodle plugins
 * local_settings.php: contains plugins local settings defined with constants
 * locallib.php: sets requirements for the moodle page, for example requirement for custom Javascript and CSS
-
+* mod_form.php: contains the form used to create and edit activities
+* settings.php: contains the settings to configure the plugin for the administration
+* view.php: contains the view configuration of the plugin
