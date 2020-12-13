@@ -5,4 +5,5 @@ The plugin is made for course admins mainly from Tampere University, for its usa
 ## Installation
 At the moment plugin can be only installed manually to the Moodle platform, but the requirement of the finished product will be implementation to the Moodle plugin library.
 ## Structure
-Plugin works as two different plugins, other being the actual plugin handling movement of information. The other part acts as an interface to use the plugin, and is implemented as a standard Moodle block plugin.
+Plugin works as two different plugins, other being the actual plugin handling movement of information. The other part acts as an interface to use the plugin, and is implemented as a standard Moodle block plugin. In the latter, the settings are inserted (Plussa course url etc.), after which the auto setup fetches course data and different tasks to Moodle.
+
