@@ -2,6 +2,7 @@
 The following list explains how the plugin code is structured and divided:
 ## classes
 Contains class definitions, supports Moodle class auto-loading
+* cache: contains classes that define caches in the plugin
 * event: contains classes that log events in the log
 * form: contains forming classes that use Moodle form API
 * local: contains classes that work in a local Moodle environment, including auto setup and forming of data
@@ -9,6 +10,7 @@ Contains class definitions, supports Moodle class auto-loading
 ## db
 Defines parts of the plugin required by Moodle
 * access.php: contains plugin capabilities, uses access API
+* caches.php: contains area defining for the caches for the Moodle API
 * install.php: contains code run at plugin installation process
 * install.xml: contains the database schema of the plugin
 * uninstall.php: contains the code run at plugin uninstallation
