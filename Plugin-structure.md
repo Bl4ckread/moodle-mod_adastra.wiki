@@ -1,5 +1,11 @@
 # Plugin structure
 The following list explains how the plugin code is structured and divided:
+## amd
+Contains the Javascript code for the frontend
+## assets
+Contains the main css style for the plugin
+## backup
+Contains the backup API of Moodle
 ## classes
 Contains class definitions, supports Moodle class auto-loading
 * cache: contains classes that define caches in the plugin
@@ -7,6 +13,7 @@ Contains class definitions, supports Moodle class auto-loading
 * form: contains forming classes that use Moodle form API
 * local: contains classes that work in a local Moodle environment, including auto setup and forming of data
 * output: contains classes that output data with output API
+* privacy: contains classes that handle user data
 ## db
 Defines parts of the plugin required by Moodle
 * access.php: contains plugin capabilities, uses access API
@@ -31,5 +38,8 @@ Contains PHPunit tests, that are using Moodle test API
 * local_settings.php: contains plugins local settings defined with constants
 * locallib.php: sets requirements for the moodle page, for example requirement for custom Javascript and CSS
 * mod_form.php: contains the form used to create and edit activities
+* submission.php: contains the code for submission cases of the tasks
 * settings.php: contains the settings to configure the plugin for the administration
+* version.php: contains the required information of plugin version number
 * view.php: contains the view configuration of the plugin
+
